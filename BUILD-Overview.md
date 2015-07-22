@@ -39,7 +39,7 @@ BUILD is implemented via the MEAN technology stack:
 
 The platform employs a modular architecture. The main modules are shown in the figure below:
 
-![](https://github.com/SAP/BUILD/tree/master/blob/master/docs/images/modular_architecture.png?raw=true)
+![](https://github.com/SAP/BUILD/blob/temp_build_all/docs/images/modular_architecture.png)
 
 The modules can be grouped in the following layers:
 
