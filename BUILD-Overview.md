@@ -55,7 +55,7 @@ Each module may inject its UI into the shell by adding menu options, routes, and
 
 ### The Team
 
-BUILD has been initiated by SAP. It is developed and maintained by a number for core development teams, each of which has a project lead, a requirements lead, a resources leads, and a number of designated code reviewers and committers. For information on the teams, team structures, and team members, see [Community Roles](https://github.com/SAP/BUILD/wiki/Community%20Roles.md).
+BUILD has been initiated by SAP. It is developed and maintained by a number for core development teams, each of which has a project lead, a requirements lead, a resources leads, and a number of designated code reviewers and committers. For information on the teams, team structures, and team members, see [Community Roles](https://github.com/SAP/BUILD/wiki/Community-Roles).
    
 
 ### Contributing
