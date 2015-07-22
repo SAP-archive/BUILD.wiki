@@ -37,9 +37,7 @@ BUILD is implemented via the MEAN technology stack:
 * **AngularJS** – the library used for coding the presentation layer.
 * **Node.js** – the environment where the server side logic is maintained.
 
-The platform employs a modular architecture. The main modules are shown in the figure below:
-
-![](https://github.com/SAP/BUILD/blob/temp_build_all/docs/images/modular_architecture.png)
+The platform employs a modular architecture.
 
 The modules can be grouped in the following layers:
 
@@ -55,7 +53,7 @@ Each module may inject its UI into the shell by adding menu options, routes, and
 
 ### The Team
 
-BUILD has been initiated by SAP. It is developed and maintained by a number for core development teams, each of which has a project lead, a requirements lead, a resources leads, and a number of designated code reviewers and committers. For information on the teams, team structures, and team members, see [Community Roles](https://github.com/SAP/BUILD/wiki/Community-Roles).
+BUILD has been initiated by SAP. It is developed and maintained by a number for core development teams, each of which has a project lead, a requirements lead, a resources leads, and a number of designated code reviewers and committers.
    
 
 ### Contributing
@@ -65,26 +63,7 @@ BUILD has been initiated by SAP. It is developed and maintained by a number for 
 
 ### Questions and Support
 
-If you have any questions or required support, you can contact the BUILD core-development teams directly using the GitHub Issue Tracker. The table below provides links to the relevant issue trackers:
-
-**Foundation Modules Issue Trackers**
-+ [angular-sap-common-directives module Issue Tracker](https://github.com/SAP/BUILD/angular-sap-common-directives/issues)
-+ [angular-sap-common-services module Issue Tracker](https://github.com/SAP/BUILD/angular-sap-common-services/issues)
-+ [angular-sap-ui-elements module Issue Tracker](https://github.com/SAP/BUILD/angular-sap-ui-elements/issues)
-+ [angular-sap-common-filters module Issue Tracker](https://github.com/SAP/BUILD/angular-sap-common-filters/issues)
-+ [node-sap-mongo-config module Issue Tracker](https://github.com/SAP/BUILD/node-sap-mongo-config/issues)
-+ [node-sap-common module Issue Tracker](https://github.com/SAP/BUILD/node-sap-common module/issues)
-+ [node-sap-app-server module Issue Tracker](https://github.com/SAP/BUILD/node-sap-app-server/issues)
-+ [node-sap-mailer module Issue Tracker](https://github.com/SAP/BUILD/node-sap-mailer/issues)
-+ [node-sap-secure-store module Issue Tracker](https://github.com/SAP/BUILD/node-sap-secure-store/issues)
-+ [node-sap-upload module Issue Tracker](https://github.com/SAP/BUILD/node-sap-upload/issues)
-+ [node-sap-mongo module Issue Tracker](https://github.com/SAP/BUILD/node-sap-mongo/issues)
-+ [node-sap-promise module Issue Tracker](https://github.com/SAP/BUILD/node-sap-promise/issues)
-+ [node-sap-logging module Issue Tracker](https://github.com/SAP/BUILD/node-sap-logging/issues)
-+ [node-sap-upload module Issue Tracker](https://github.com/SAP/BUILD/node-sap-upload/issues)
-+ [node-sap-mongo-config module Issue Tracker](https://github.com/SAP/BUILD/node-sap-mongo-config/issues)
-+ [node-sap-build module Issue Tracker](https://github.com/SAP/BUILD/node-sap-build/issues)
-
+If you have any questions or required support, you can contact the BUILD core-development teams directly using the [GitHub Issue Tracker](https://github.com/SAP/BUILD/issues). 
 
 
 ### Copyright and License
