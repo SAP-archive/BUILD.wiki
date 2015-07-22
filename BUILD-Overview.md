@@ -39,7 +39,7 @@ BUILD is implemented via the MEAN technology stack:
 
 The platform employs a modular architecture. The main modules are shown in the figure below:
 
-![](https://github.com/SAP/BUILD/blob/master/docs/images/modular_architecture.png?raw=true)
+![](https://github.com/SAP/BUILD/tree/master/blob/master/docs/images/modular_architecture.png?raw=true)
 
 The modules can be grouped in the following layers:
 
@@ -55,7 +55,7 @@ Each module may inject its UI into the shell by adding menu options, routes, and
 
 ### The Team
 
-BUILD has been initiated by SAP. It is developed and maintained by a number for core development teams, each of which has a project lead, a requirements lead, a resources leads, and a number of designated code reviewers and committers. For information on the teams, team structures, and team members, see [Community Roles](https://github.com/SAP/BUILD/BUILD/blob/master/Community%20Roles.md).
+BUILD has been initiated by SAP. It is developed and maintained by a number for core development teams, each of which has a project lead, a requirements lead, a resources leads, and a number of designated code reviewers and committers. For information on the teams, team structures, and team members, see [Community Roles](https://github.com/SAP/BUILD/wiki/Community%20Roles.md).
    
 
 ### Contributing
@@ -68,27 +68,27 @@ BUILD has been initiated by SAP. It is developed and maintained by a number for 
 If you have any questions or required support, you can contact the BUILD core-development teams directly using the GitHub Issue Tracker. The table below provides links to the relevant issue trackers:
 
 **Foundation Modules Issue Trackers**
-+ [angular-sap-common-directives module Issue Tracker](https://github.com/SAP/BUILD/angular-sap-common-directives/issues)
-+ [angular-sap-common-services module Issue Tracker](https://github.com/SAP/BUILD/angular-sap-common-services/issues)
-+ [angular-sap-ui-elements module Issue Tracker](https://github.com/SAP/BUILD/angular-sap-ui-elements/issues)
-+ [angular-sap-common-filters module Issue Tracker](https://github.com/SAP/BUILD/angular-sap-common-filters/issues)
-+ [node-sap-mongo-config module Issue Tracker](https://github.com/SAP/BUILD/node-sap-mongo-config/issues)
-+ [node-sap-common module Issue Tracker](https://github.com/SAP/BUILD/node-sap-common module/issues)
-+ [node-sap-app-server module Issue Tracker](https://github.com/SAP/BUILD/node-sap-app-server/issues)
-+ [node-sap-mailer module Issue Tracker](https://github.com/SAP/BUILD/node-sap-mailer/issues)
-+ [node-sap-secure-store module Issue Tracker](https://github.com/SAP/BUILD/node-sap-secure-store/issues)
-+ [node-sap-upload module Issue Tracker](https://github.com/SAP/BUILD/node-sap-upload/issues)
-+ [node-sap-mongo module Issue Tracker](https://github.com/SAP/BUILD/node-sap-mongo/issues)
-+ [node-sap-promise module Issue Tracker](https://github.com/SAP/BUILD/node-sap-promise/issues)
-+ [node-sap-logging module Issue Tracker](https://github.com/SAP/BUILD/node-sap-logging/issues)
-+ [node-sap-upload module Issue Tracker](https://github.com/SAP/BUILD/node-sap-upload/issues)
-+ [node-sap-mongo-config module Issue Tracker](https://github.com/SAP/BUILD/node-sap-mongo-config/issues)
-+ [node-sap-build module Issue Tracker](https://github.com/SAP/BUILD/node-sap-build/issues)
++ [angular-sap-common-directives module Issue Tracker](https://github.com/SAP/BUILD/tree/master/angular-sap-common-directives/issues)
++ [angular-sap-common-services module Issue Tracker](https://github.com/SAP/BUILD/tree/master/angular-sap-common-services/issues)
++ [angular-sap-ui-elements module Issue Tracker](https://github.com/SAP/BUILD/tree/master/angular-sap-ui-elements/issues)
++ [angular-sap-common-filters module Issue Tracker](https://github.com/SAP/BUILD/tree/master/angular-sap-common-filters/issues)
++ [node-sap-mongo-config module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-mongo-config/issues)
++ [node-sap-common module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-common module/issues)
++ [node-sap-app-server module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-app-server/issues)
++ [node-sap-mailer module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-mailer/issues)
++ [node-sap-secure-store module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-secure-store/issues)
++ [node-sap-upload module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-upload/issues)
++ [node-sap-mongo module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-mongo/issues)
++ [node-sap-promise module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-promise/issues)
++ [node-sap-logging module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-logging/issues)
++ [node-sap-upload module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-upload/issues)
++ [node-sap-mongo-config module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-mongo-config/issues)
++ [node-sap-build module Issue Tracker](https://github.com/SAP/BUILD/tree/master/node-sap-build/issues)
 
 
 
 ### Copyright and License
 
 + [Apache License](https://github.com/SAP/BUILD/wiki/License)
-+ [Individual Contribution License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BIndividual%2BContributor%2BLicense%2BAgreement.pdf) 
-+ [Corporate Contributor License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BCorporate%2BContributor%2BLicense%2BAgreement.pdf) 
++ [Individual Contribution License Agreement](https://github.com/SAP/BUILD/wiki/SAP%20License%20Agreements/SAP%2BIndividual%2BContributor%2BLicense%2BAgreement.pdf) 
++ [Corporate Contributor License Agreement](https://github.com/SAP/BUILD/wiki/SAP%20License%20Agreements/SAP%2BCorporate%2BContributor%2BLicense%2BAgreement.pdf) 
