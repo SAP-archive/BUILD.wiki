@@ -77,7 +77,7 @@ Please review our our [Communications Guidelines](https://github.com/SAP/BUILD/w
 
 + [Communications Guidelines](https://github.com/SAP/BUILD/wiki/Communications-Guidelines)
 + [BUILD Style Guide](https://github.com/SAP/BUILD/wiki/BUILD-Style-Guide)
-+ [Community Roles](https://github.com/SAP/BUILD/blob/master/Community%20Roles.md)
++ [Community Roles](https://github.com/SAP/BUILD/wiki/Community-Roles)
 + [Apache License](https://github.com/SAP/BUILD/wiki/License)
 + [Individual Contribution License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BIndividual%2BContributor%2BLicense%2BAgreement.pdf) 
 + [Corporate Contributor License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BCorporate%2BContributor%2BLicense%2BAgreement.pdf) 
