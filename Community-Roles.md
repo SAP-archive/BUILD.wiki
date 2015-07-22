@@ -75,7 +75,7 @@ On a daily basis, reviewers are responsible for:
 
 + Monitoring the Issue Tracker and triage incoming issues to ensure correct categorization and prioritization.
 
-**Note**:  In order to optimize the chances for your submissions to pass the review stage, we recommend you review  [BUILD Style Guide](https://github.com/SAP/BUILD/Norman/wiki/Project-Norman-Style-Guide).
+**Note**:  In order to optimize the chances for your submissions to pass the review stage, we recommend you review  [BUILD Style Guide](https://github.com/SAP/BUILD/wiki/BUILD-Style-Guide).
 
 **Note**:  You can find identify current reviewers on each sub-project <a href="#Who are the Reviews and Committers of BUILD Modules?">here</a>.
 
@@ -126,7 +126,7 @@ Each Sub-Project Steering Committee comprises the following:
 
 The BUILD Steering Committee comprises the following members:
 
-+ **Requirements/Scope Lead** - the requirements lead is responsible for liasing with the sub-project requirments leads to ensure that all agreed requirments are gathered. The requirements lead is responsible for monitoring the progress of sub-projects requirements on a release-by-release basis.
++ **Requirements/Scope Lead** - the requirements lead is responsible for liasing with the sub-project requirements leads to ensure that all agreed requirements are gathered. The requirements lead is responsible for monitoring the progress of sub-projects requirements on a release-by-release basis.
 
 + **Project Execution/Management Lead** - The project execution/management lead is resposible for the following:
 
@@ -278,9 +278,9 @@ Each Sub-Project Steering Committee comprises the following:
 
 The BUILD Steering Committee comprises the following members:
 
-+ **Requirements/Scope Lead** - the requirements lead is responsible for liasing with the sub-project requirments leads to ensure that all agreed requirments are gathered. The requirements lead is responsible for monitoring the progress of sub-projects requirements on a release-by-release basis.
++ **Requirements/Scope Lead** - the requirements lead is responsible for liasing with the sub-project requirments leads to ensure that all agreed requirements are gathered. The requirements lead is responsible for monitoring the progress of sub-projects requirements on a release-by-release basis.
 
-+ **Project Execution/Management Lead** - The project execution/management lead is resposible for the following:
++ **Project Execution/Management Lead** - The project execution/management lead is responsible for the following:
 
     + Ensuring visibility and communication across the team and overall BUILD project, and communicating project status to stakeholders and the team through various means, such as weekly status reports, quality reports, iteration reviews, project meetings and so forth.
     
