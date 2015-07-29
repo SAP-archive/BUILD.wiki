@@ -187,7 +187,7 @@
       same "printed page" as the copyright notice for easier
       identification within third-party archives.
 
-   Copyright [yyyy] [name of copyright owner]
+   Copyright 2015 SAP SE
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -201,9 +201,12 @@
    See the License for the specific language governing permissions and
    limitations under the License.
 
+##APIs
+ 
+This project may include APIs to SAP or third party products or services. The use of these APIs, products and services may be subject to additional agreements. In no event shall the application of the Apache Software License, v.2 to this project grant any rights in or to these APIs, products or services that would alter, expand, be inconsistent with, or supersede any terms of these additional agreements. “API” means application programming interfaces, as well as their respective specifications and implementing code that allows other software products to communicate with or call on SAP or third party products or services (for example, SAP Enterprise Services, BAPIs, Idocs, RFCs and ABAP calls or other user exits) and may be made available through SAP or third party products, SDKs, documentation or other media. 
 
 --------------------------------------------------------------------------------------------------------------------------
-BUILD SUBCOMPONENTS:
+##BUILD SUBCOMPONENTS:
 
 BUILD includes the following subcomponents that are subject to separate license terms.
 Your use of these subcomponents is subject to the seperate license terms applicable to
@@ -314,7 +317,7 @@ through Google Fonts (www.google.com/fonts) under the terms of the Apache Softwa
 
 --------------------------------------------------------------------------------------------------------------------------
 
-The MIT License (MIT)
+##The MIT License (MIT)
 
 Copyright (c) <year> <copyright holders>
 
@@ -339,7 +342,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------------------------------------------------
 
-The BSD 3-Clause License
+##The BSD 3-Clause License
 
 Copyright (c) <YEAR>, <OWNER>
 All rights reserved.
