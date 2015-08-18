@@ -15,15 +15,13 @@ We want to make it simple and rewarding to contribute to BUILD based on the foll
 
 You might know what you want to do. Otherwise consider contributing to BUILD in one or all of the following ways: 
 
-+ **Contribute Bug Reports** - contribute by reporting bugs you encountered when using Project BUILD. 
+**Contribute Bug Reports** - contribute by reporting bugs you encountered when using Project BUILD. 
 
 When you report a bug, a code reviewer/committer on the core development team reviews it, approves it as a real bug, asks you for for more details, or closes it. 
 
-Approved bugs are either assigned to a committer in GitHub to fix or added to the backlog for future resolution. All bugs remain open until they are fixed. A bug that is about a real bug is closed as soon as the fix is committed. The closing comment explains which version(s) contain the fix. For more information on reporting bugs using the GitHub Issue Tracker of the relevant sub-project, see <a href="#Using The GitHub Issue Tracker"> Using The GitHub Issue Tracker</a>.
+Approved bugs are either assigned to a committer in GitHub to fix or added to the backlog for future resolution. All bugs remain open until they are fixed. A bug that is about a real bug is closed as soon as the fix is committed. The closing comment explains which version(s) contain the fix. For more information on reporting bugs using the GitHub Issue Tracker of the relevant sub-project, see (Using the GitHub Issue Tracker).[https://github.com/SAP/BUILD/wiki/Using The GitHub Issue Tracker].
 
 + **Contribute New Features** - contribute new features you've developed.
-
-
 
 For instructions on how to submit a pull request for your new feature, read <a href="#Changing Code and Submitting     Your Changes">   Changing Code and Submitting Your Changes</a>
 
