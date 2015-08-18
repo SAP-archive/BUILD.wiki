@@ -80,12 +80,11 @@ Click the Submit Issue button.
 
 Once an issue has been created, you can click comment to add further comments or respond.
 
-Changing Code and Submitting Your Changes
+#Changing Code and Submitting Your Changes
 
 Use the following procedure to change code, whether it is a bug fix or a new feature, and submit your changes:
 
-1. Review the Apache License which outlines both your and the Project Norman Open Source Community's legal rights regarding your contribution.
-
+1. Review the Apache License which outlines both your and the Project Norman Open Source Community's legal rights regarding your contribution. 
 2. Download, read, sign, and send us our Individual Contribution License Agreement if you want to submit code as an individual. Alternatively, if you want to submit code on behalf of your employer, a company representative authorized to do so needs to download, fill, and print the Corporate Contributor License Agreement form.
 
 3. Fork the sub-project repo. For more information, see Fork a Repo.
@@ -94,21 +93,22 @@ Use the following procedure to change code, whether it is a bug fix or a new fea
 
 5. Implement your new feature or bug fix on your branch, taking the following into consideration:
 
-Base all your work off of the master branch.
-Please name your branch to match the new feature of bug fix that you are submitting.
-Please do not submit more than one feature or bug fix per pull request.
-Implement your new feature or bug fix on your branch.
-For consistency, and to enhance the chances that your contribution will be passed for review without corrections required, ensure that your code conforms to our current approach. For more information, see the Project Norman Style Guide.
-Be sure your author field in Git is filled out correctly, including full name and email address. This enables us to credit you for your contribution.
+* Base all your work off of the master branch.
+* Please name your branch to match the new feature of bug fix that you are submitting.
+* Please do not submit more than one feature or bug fix per pull request.
+* Implement your new feature or bug fix on your branch.
+* For consistency, and to enhance the chances that your contribution will be passed for review without corrections required, ensure that your code conforms to our current approach. For more information, see the [BUILD Style Guide]().
+* Be sure your author field in Git is filled out correctly, including full name and email address. This enables us to credit you for your contribution.
+
 6. Perform the requisite pre-pull request testing procedures. Please include tests to prove your code works.
 
 A link to a comprehensive guide to testing new code prior to submitting your pull request will be inserted shortly.
 
-7. Push the changes on your fork, and submit pull request for original repository. Fore more information, see Using Pull Requests.
+7. Push the changes on your fork, and submit pull request for original repository. Fore more information, see [Using Pull Requests]().
 
-Note: For guidelines on commit messages, see the Project Norman Style Guide.
+**Note**: For guidelines on commit messages, see the [BUILD Style Guide]().
 
-8. When you have submitted a pull request, a reviewer on the project team reviews your contribution to evaluate whether it can be committed to the master copy of the project, whether further discussion and development for further consideration, or whether it is not accepted as a contribution. It is generally expected that some communication is required with contributors after they have submitted a pull request, and quite rare that a contribution is accepted without qualification on the first attempt. To identify reviewers and committers for each sub-project, click here.
+8. When you have submitted a pull request, a reviewer on the project team reviews your contribution to evaluate whether it can be committed to the master copy of the project, whether further discussion and development for further consideration, or whether it is not accepted as a contribution. It is generally expected that some communication is required with contributors after they have submitted a pull request, and quite rare that a contribution is accepted without qualification on the first attempt. To identify reviewers and committers for each module, click here.
 
 ###Links to Contribution-Releated Documents
 
