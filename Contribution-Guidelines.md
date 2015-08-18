@@ -1,4 +1,4 @@
-**About This Document**: _BUILD is composed of the modules, each of which have their own repository. This document describes how to make contributions to any of these modules._
+_BUILD is composed of <a href="#Modules in Build">multiple modules</a>, each of which have their own repository. This document describes how to make contributions to any of these modules._ 
 
 We want to make it simple and rewarding to contribute to BUILD based on the following principles:  
 
