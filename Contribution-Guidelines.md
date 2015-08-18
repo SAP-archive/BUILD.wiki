@@ -121,7 +121,7 @@ Use the following procedure to change code, whether it is a bug fix or a new fea
 * Please name your branch to match the new feature of bug fix that you are submitting.
 * Please do not submit more than one feature or bug fix per pull request.
 * Implement your new feature or bug fix on your branch.
-* For consistency, and to enhance the chances that your contribution will be passed for review without corrections required, ensure that your code conforms to our current approach. For more information, see the [BUILD Style Guide]().
+* For consistency, and to enhance the chances that your contribution will be passed for review without corrections required, ensure that your code conforms to our current approach. For more information, see the [BUILD Style Guide](https://github.com/SAP/BUILD/wiki/Coding-Guidelines-for-Angular-JS).
 * Be sure your author field in Git is filled out correctly, including full name and email address. This enables us to credit you for your contribution.
 
 6. Perform the requisite pre-pull request testing procedures. Please include tests to prove your code works.
@@ -130,7 +130,7 @@ A link to a comprehensive guide to testing new code prior to submitting your pul
 
 7. Push the changes on your fork, and submit pull request for original repository. Fore more information, see [Using Pull Requests]().
 
-**Note**: For guidelines on commit messages, see the [BUILD Style Guide]().
+**Note**: For guidelines on commit messages, see the [BUILD Style Guide](https://github.com/SAP/BUILD/wiki/Coding-Guidelines-for-Angular-JS).
 
 8. When you have submitted a pull request, a reviewer on the project team reviews your contribution to evaluate whether it can be committed to the master copy of the project, whether further discussion and development for further consideration, or whether it is not accepted as a contribution. It is generally expected that some communication is required with contributors after they have submitted a pull request, and quite rare that a contribution is accepted without qualification on the first attempt. To identify reviewers and committers for each module, click [here](https://github.com/SAP/BUILD/wiki/Community-Roles).
 
