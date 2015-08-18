@@ -37,17 +37,20 @@ Please review our our [Communications Guidelines](https://github.com/SAP/BUILD/w
 
 Note: You can highlight issues you create in the Issue Tracker for the attention of a specific person by adding # and the relevant GitHub user name / identifier to the title of the issue. GitHub usernames are displayed in parentheses in the table below. If you do not identify a specific user, your issue is assigned to the most appropriate member of the team. To identify team member of individual Norman sub-projects, click here.
 
-<a name="###Ask Questions Using Issue Tracker">Asking Questions Using Issue Tracker</a> 
 
-1. Click the New Issue button in the Issue Tracker of the relevant sub-project.
 
-2. Include the text #Question in the title of issue.
+###<a name="Ask Questions Using Issue Tracker">Asking Questions Using Issue Tracker</a>
+
+1. Click the <b>New Issue</b> button in the Issue Tracker of the relevant <a href="#Useful Links"></a>sub-project.
+
+2. Include the text **#Question** in the title of issue.
 
 3. Ensure the summary reflects the essence of your question, to enable community members to identify if it is relevant to them.
 
-4. Click the Submit Issue button.
+4. Click the <b>Submit Issue</b> button.
 
-Once an Issue has been created, you can click comment to add further comments or respond.
+   Once an Issue has been created, you can click comment to add further comments or respond.
+ 
 
 ###<a name="Report Bugs">Report Bugs In the Issue Tracker</a>
 
@@ -77,21 +80,6 @@ Follow these steps to report a bug you've found in BUILD:
    To review the complete guidelines for reporting bugs, see [Guidelines for Bug Reports](https://github.com/SAP/BUILD/wiki/Guidelines-for-Bug-Reports).
 
    Once an issue has been created, you can click comment to add further comments or respond.
-
-
-
-###<a name="Ask Questions Using Issue Tracker">Asking Questions Using Issue Tracker</a>
-
-1. Click the <b>New Issue</b> button in the Issue Tracker of the relevant <a href="#Useful Links"></a>sub-project.
-
-2. Include the text **#Question** in the title of issue.
-
-3. Ensure the summary reflects the essence of your question, to enable community members to identify if it is relevant to them.
-
-4. Click the <b>Submit Issue</b> button.
-
-   Once an Issue has been created, you can click comment to add further comments or respond.
-  
 
 ###<a name="Proposing Enhancements Using Issue Tracker"></a> Proposing Enhancements Using Issue Tracker
 
