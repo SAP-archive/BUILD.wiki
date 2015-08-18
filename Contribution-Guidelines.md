@@ -1,7 +1,5 @@
 **About This Document**: _BUILD is composed of the modules, each of which have their own repository. This document describes how to make contributions to any of these modules._
 
-So you want to contribute to BUILD? Good choice! There is lots of scope for contribution, and there's plenty to do! **!!Although we are not currently reviewing or accepting code contribution, our core-development team want to hear about any bugs you encounter, and answer any questions you might have!!** 
-
 We want to make it simple and rewarding to contribute to BUILD based on the following principles:  
 
 + Free, permanent, and public availability of the most up-to-date code base.
