@@ -21,6 +21,6 @@ Follow these steps to report a bug you've found in BUILD:
 
 6. Click the <b>Submit Issue</b> button.
 
-   To review the complete guidelines for reporting bugs, see [Guidelines for Bug Reports](https://github.wdf.sap.corp/Norman/Norman/wiki/Guidelines-for-Bug-Reports).
+   To review the complete guidelines for reporting bugs, see [Guidelines for Bug Reports](https://github.com/SAP/BUILD/wiki/Guidelines-for-Bug-Reports).
 
    Once an issue has been created, you can click comment to add further comments or respond.
