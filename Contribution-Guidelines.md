@@ -19,7 +19,7 @@ You might know what you want to do. Otherwise consider contributing to BUILD in 
 
 When you report a bug, a code reviewer/committer on the core development team reviews it, approves it as a real bug, asks you for for more details, or closes it. 
 
-Approved bugs are either assigned to a committer in GitHub to fix or added to the backlog for future resolution. All bugs remain open until they are fixed. A bug that is about a real bug is closed as soon as the fix is committed. The closing comment explains which version(s) contain the fix. For more information on reporting bugs using the GitHub Issue Tracker of the relevant sub-project, see [Using the GitHub Issue Tracker].(https://github.com/SAP/BUILD/wiki/Using The GitHub Issue Tracker).
+Approved bugs are either assigned to a committer in GitHub to fix or added to the backlog for future resolution. All bugs remain open until they are fixed. A bug that is about a real bug is closed as soon as the fix is committed. The closing comment explains which version(s) contain the fix. For more information on reporting bugs using the GitHub Issue Tracker of the relevant sub-project, see [Create Bug Reports](https://github.com/SAP/BUILD/wiki/Create Bug Reports).
 
 + **Contribute New Features** - contribute new features you've developed.
 
