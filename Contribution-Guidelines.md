@@ -15,15 +15,15 @@ We want to make it simple and rewarding to contribute to BUILD based on the foll
 
 You might know what you want to do. Otherwise consider contributing to BUILD in one or all of the following ways: 
 
-**Contribute Bug Reports** - contribute by reporting bugs you encountered when using Project BUILD. 
++**Contribute Bug Reports** - contribute by reporting bugs you encountered when using Project BUILD. 
 
 When you report a bug, a code reviewer/committer on the core development team reviews it, approves it as a real bug, asks you for for more details, or closes it. 
 
 Approved bugs are either assigned to a committer in GitHub to fix or added to the backlog for future resolution. All bugs remain open until they are fixed. A bug that is about a real bug is closed as soon as the fix is committed. The closing comment explains which version(s) contain the fix. For more information on reporting bugs using the GitHub Issue Tracker of the relevant sub-project, see [Create Bug Reports](https://github.com/SAP/BUILD/wiki/Create Bug Reports).
 
-**Contribute Bug Fixes** - you can contribute by fixing bugs. Simply browse the GitHub Issue Tracker for the relevant sub-project, and identify a bug with the label Please Contribute you want to fix. Before you begin, make sure that it is reproducible in the latest version of the sub-project, and has not already been fixed. For instructions on how to submit a pull request to include your bug fix in the latest version of the relevant sub-project, please review [Changing Code and Submitting Your Changes]().
++ **Contribute Bug Fixes** - you can contribute by fixing bugs. Simply browse the GitHub Issue Tracker for the relevant sub-project, and identify a bug with the label Please Contribute you want to fix. Before you begin, make sure that it is reproducible in the latest version of the sub-project, and has not already been fixed. For instructions on how to submit a pull request to include your bug fix in the latest version of the relevant sub-project, please review [Changing Code and Submitting Your Changes]().
 
-**Contribute Enhancements and Optimizations** - you can contribute new features or enhancements, or contribute to already scheduled new features (with the label Please Contribute) in the sub-project GitHub Issue Tracker. Project Norman welcomes optimizations, new features and enhancements to existing features. However, we do not accept all feature requests. Therefore, to ensure that you are spending your time wisely, prior to coding your proposed enhancements we request that propose and discuss new features to core project developer first by creating an Issue labelled Feature Enhancement in the relevant sub-project GitHub Issue Tracker. For more information on proposing new features using the GitHub Issue Tracker of the relevant sub-project, see Using The [](GitHub Issue Tracker).
++ **Contribute Enhancements and Optimizations** - you can contribute new features or enhancements, or contribute to already scheduled new features (with the label Please Contribute) in the sub-project GitHub Issue Tracker. Project Norman welcomes optimizations, new features and enhancements to existing features. However, we do not accept all feature requests. Therefore, to ensure that you are spending your time wisely, prior to coding your proposed enhancements we request that propose and discuss new features to core project developer first by creating an Issue labelled Feature Enhancement in the relevant sub-project GitHub Issue Tracker. For more information on proposing new features using the GitHub Issue Tracker of the relevant sub-project, see Using The [](GitHub Issue Tracker).
 
 When a core developer responds, discuss the proposed enhancement with them. Once this discussion yields a shared consensus, you can confidently proceed and create the code. Furthermore, the developer might have some valuable hints and tips that save you a lot of time of and effort.However, before you do any work beyond conceptual, we recommend you post an Issue with the label User Story on the GitHub Issue Tracker. When a core developer contacts you, discuss the proposed enhancement with them.
 
@@ -35,7 +35,7 @@ For instructions on how to submit a pull request for your new feature, please re
 
 ##<a name="Using The GitHub Issue Tracker"></a> Using the GitHub Issue Tracker
 
-Please review our our [Communications Guidelines](https://github.wdf.sap.corp/Norman/Norman/wiki/Communication-Guidelines) document before posting on the GitHub Issue Tracker. You can use the Issue Tracker of the relevant sub-project to do the following:
+Please review our our [Communications Guidelines](https://github.com/SAP/BUILD/wiki/Communication-Guidelines) document before posting on the GitHub Issue Tracker. You can use the Issue Tracker of the relevant sub-project to do the following:
 
 + <a href="#Ask Questions Using Issue Tracker"> Ask Questions</a> - you can ask our core development team, or any contributors viewing issues in the Issue Tracker, question regarding anything and everything in BUILD. 
 
@@ -45,15 +45,15 @@ Propose Enhancements - you can propose enhancements, new features, and optimizat
 
 Note: You can highlight issues you create in the Issue Tracker for the attention of a specific person by adding # and the relevant GitHub user name / identifier to the title of the issue. GitHub usernames are displayed in parentheses in the table below. If you do not identify a specific user, your issue is assigned to the most appropriate member of the team. To identify team member of individual Norman sub-projects, click here.
 
-Asking Questions Using Issue Tracker
+##Asking Questions Using Issue Tracker
 
-Click the New Issue button in the Issue Tracker of the relevant sub-project.
+1. Click the New Issue button in the Issue Tracker of the relevant sub-project.
 
-Include the text #Question in the title of issue.
+2. Include the text #Question in the title of issue.
 
-Ensure the summary reflects the essence of your question, to enable community members to identify if it is releveant to them.
+3. Ensure the summary reflects the essence of your question, to enable community members to identify if it is relevant to them.
 
-Click the Submit Issue button.
+4. Click the Submit Issue button.
 
 Once an Issue has been created, you can click comment to add further comments or respond.
 
@@ -70,13 +70,13 @@ Once an Issue has been created, you can click comment to add further comments or
    Once an Issue has been created, you can click comment to add further comments or respond.
   
 
-Proposing Enhancements Using Issue Tracker
+###<a name="Proposing Enhancements Using Issue Tracker"></a> Proposing Enhancements Using Issue Tracker
 
-New feature or enhacement proposals can be created using the GitHub Issue Tracker for each sub-project.
+1. New feature or enhancement proposals can be created using the GitHub Issue Tracker for each sub-project.
 
-Include the text #Feature Enhancement in the title of issue.
+2. Include the text *#Feature Enhancement* in the title of issue.
 
-Click the Submit Issue button.
+3. Click the *Submit Issue* button.
 
 Once an issue has been created, you can click comment to add further comments or respond.
 
@@ -84,12 +84,12 @@ Once an issue has been created, you can click comment to add further comments or
 
 Use the following procedure to change code, whether it is a bug fix or a new feature, and submit your changes:
 
-1. Review the Apache License which outlines both your and the Project Norman Open Source Community's legal rights regarding your contribution. 
-2. Download, read, sign, and send us our Individual Contribution License Agreement if you want to submit code as an individual. Alternatively, if you want to submit code on behalf of your employer, a company representative authorized to do so needs to download, fill, and print the Corporate Contributor License Agreement form.
+1. Review the [Apache License] which outlines both your and the BUIL Open Source Community's legal rights regarding your contribution. 
+2. Download, read, sign, and send us our [Individual Contribution License Agreement]() if you want to submit code as an individual. Alternatively, if you want to submit code on behalf of your employer, a company representative authorized to do so needs to download, fill, and print the [Corporate Contributor License Agreement]() form.
 
-3. Fork the sub-project repo. For more information, see Fork a Repo.
+3. Fork the module. For more information, see [Fork a Repo](https://help.github.com/articles/fork-a-repo/).
 
-4. Install the required dependancies and tools.
+4. Install the required dependencies and tools.
 
 5. Implement your new feature or bug fix on your branch, taking the following into consideration:
 
@@ -108,15 +108,15 @@ A link to a comprehensive guide to testing new code prior to submitting your pul
 
 **Note**: For guidelines on commit messages, see the [BUILD Style Guide]().
 
-8. When you have submitted a pull request, a reviewer on the project team reviews your contribution to evaluate whether it can be committed to the master copy of the project, whether further discussion and development for further consideration, or whether it is not accepted as a contribution. It is generally expected that some communication is required with contributors after they have submitted a pull request, and quite rare that a contribution is accepted without qualification on the first attempt. To identify reviewers and committers for each module, click here.
+8. When you have submitted a pull request, a reviewer on the project team reviews your contribution to evaluate whether it can be committed to the master copy of the project, whether further discussion and development for further consideration, or whether it is not accepted as a contribution. It is generally expected that some communication is required with contributors after they have submitted a pull request, and quite rare that a contribution is accepted without qualification on the first attempt. To identify reviewers and committers for each module, click [here](https://github.com/SAP/BUILD/wiki/Community-Roles).
 
-###Links to Contribution-Releated Documents
+###Links to Contribution-Related Documents
 
 + [Communications Guidelines](https://github.com/SAP/BUILD/wiki/Communication-Guidelines)
 + [BUILD Style Guide](https://github.com/SAP/BUILD/wiki/BUILD-Style-Guide)
 + [Community Roles](https://github.com/SAP/BUILD/wiki/Community%20Roles.md)
 + [Apache License](https://github.com/SAP/BUILD/wiki/License)
-+ [Individual Contribution License Agreement](https://github.wdf.sap.corp/Norman/Norman/blob/master/docs/SAP%20License%20Agreements/SAP%2BIndividual%2BContributor%2BLicense%2BAgreement.pdf) 
-+ [Corporate Contributor License Agreement](https://github.wdf.sap.corp/Norman/Norman/blob/master/docs/SAP%20License%20Agreements/SAP%2BCorporate%2BContributor%2BLicense%2BAgreement.pdf) 
++ [Individual Contribution License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BCorporate%2BContributor%2BLicense%2BAgreement.pdf) 
++ [Corporate Contributor License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BIndividual%2BContributor%2BLicense%2BAgreement.pdf) 
 + [Guidelines for Bug Reports](https://github.com/SAP/BUILD/wiki/Guidelines-for-Bug-Reports)
 + [Community Guidelines](https://github.com/SAP/BUILD/wiki/Community-Guidelines)
