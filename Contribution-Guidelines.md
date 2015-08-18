@@ -15,7 +15,13 @@ We want to make it simple and rewarding to contribute to BUILD based on the foll
 
 You might know what you want to do. Otherwise consider contributing to BUILD in one or all of the following ways: 
 
-+ **Contribute Bug Reports** - contribute by reporting bugs you encountered when using Project BUILD. When you report a bug, a code reviewer/committer on the core development team reviews it, approves it as a real bug, asks you for for more details, or closes it. Approved bugs are either assigned to a committer in GitHub to fix or added to the backlog for future resolution. All bugs remain open until they are fixed. A bug that is about a real bug is closed as soon as the fix is committed. The closing comment explains which version(s) contain the fix. For more information on reporting bugs using the GitHub Issue Tracker of the relevant sub-project, see <a href="#Changing Code and Submitting Your Changes"> Changing Code and Submitting Your Changes</a>.
++ **Contribute Bug Reports** - contribute by reporting bugs you encountered when using Project BUILD. When you report a bug, a code reviewer/committer on the core development team reviews it, approves it as a real bug, asks you for for more details, or closes it. Approved bugs are either assigned to a committer in GitHub to fix or added to the backlog for future resolution. All bugs remain open until they are fixed. A bug that is about a real bug is closed as soon as the fix is committed. The closing comment explains which version(s) contain the fix. For more information on reporting bugs using the GitHub Issue Tracker of the relevant sub-project, see <a href="#Changing Code_and_Submitting_Your_Changes"> Changing Code and Submitting Your Changes</a>.
+
+
+<a href="#Changing Code_and_Submitting_Your_Changes"> Changing Code and Submitting Your Changes</a>
+
+<a href="#JS">JavaScript</a> 
+###<a name="JS"></a>Javascript
 
 + **Contribute Bug Fixes** - you can contribute by fixing bugs. Simply browse the GitHub Issue Tracker for the relevant sub-project, and identify a bug with the label Please Contribute you want to fix. Before you begin, make sure that it is reproducible in the latest version of the sub-project, and has not already been fixed. For instructions on how to submit a pull request to include your bug fix in the latest version of the relevant sub-project, please review <a href="Changing Code and Submitting Your Changes"> Changing Code and Submitting Your Changes</a>.
 
@@ -103,7 +109,7 @@ Follow these steps to report a bug you've found in BUILD:
 
 Once an issue has been created, you can click comment to add further comments or respond.
 
-###<a name="Changing Code and Submitting Your Changes"></a> Changing Code and Submitting Your Changes
+###<a name="Changing Code_and_Submitting_Your_Changes"></a>Changing Code and Submitting Your Changes
 
 Use the following procedure to change code, whether it is a bug fix or a new feature, and submit your changes:
 
