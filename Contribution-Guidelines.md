@@ -109,7 +109,7 @@ Follow these steps to report a bug you've found in BUILD:
 
 Once an issue has been created, you can click comment to add further comments or respond.
 
-###<a name="Changing Code_and_Submitting_Your_Changes"></a>Changing Code and Submitting Your Changes
+#<a name="Changing Code_and_Submitting_Your_Changes"></a>Changing Code and Submitting Your Changes
 
 Use the following procedure to change code, whether it is a bug fix or a new feature, and submit your changes:
 
