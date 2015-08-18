@@ -21,8 +21,9 @@
 * <a href="#Broadcast">Message Broadcast</a>	
 * <a href="#Testing">Testing</a>	
 * <a href="#JQuery">JQuery</a>
-* <a href="#References">References</a>	
-
+* <a href="#References">References</a>
+	
+###<a name="JS"></a>Javascript
 * Use Strict.
 * Define one component per file
 * Refer to your normal JavaScript coding guidelines
