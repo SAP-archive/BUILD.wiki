@@ -16,7 +16,11 @@ BUILD is composed of [multiple modules](https://github.com/SAP/BUILD), each of w
 
 There are core developers responsible for scheduled developments and for liaising with contributors. You can communicate with the core developers for a BUILD module via the Issue Tracker for that module. For more information, see [Using the Issue Tracker](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker).
 
-All code should conform to the [BUILD Coding Style Guide](https://github.com/SAP/BUILD/wiki/Coding-Guidelines-for-Angular-JS). 
+All code should conform to the [BUILD Coding Style Guide](https://github.com/SAP/BUILD/wiki/Coding-Guidelines-for-Angular-JS).
+
+You can read about **Making Contributions** to BUILD in the next section of this document.
+
+You can read about **Changing Code and Submitting Your Changes** in the final section of this document.  
 
 ##Making Contributions
 
@@ -72,4 +76,3 @@ Use the following procedure to change code, whether it is a bug fix or a new fea
 + [Corporate Contributor License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BCorporate%2BContributor%2BLicense%2BAgreement.pdf) 
 + [Guidelines for Bug Reports](https://github.com/SAP/BUILD/wiki/Guidelines-for-Bug-Reports)
 + [Community Guidelines](https://github.com/SAP/BUILD/wiki/Community-Guidelines)
-
