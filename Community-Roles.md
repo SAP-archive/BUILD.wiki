@@ -81,7 +81,7 @@ Established contributors in a project can be enabled as reviewers for that proje
 **Note**:  You can find identify current committers on each sub-project <a href="#Who are the Reviews and Committers of BUILD Module?">here</a>.
 
 
-###BUILD and Module Steering Committee Members
+###BUILD Module Steering Committee Members
 
 Each module of BUILD should run on day to day basis by the contributors, and operates under the guidance of the of the steering committee for that module. Module steering committees are responsible for providing oversight of sub-project developments, securing and organizing resources, removing obstacles, and resolving conflicts. 
 
