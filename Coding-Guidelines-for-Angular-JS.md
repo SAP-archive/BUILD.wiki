@@ -1,4 +1,6 @@
 ## Table of Contents
+Miscellaneous Code Conventions
+* <a href="#Miscellaneous Code Conventions">Miscellaneous Code Conventions</a> 
 * <a href="#JS">JavaScript</a> 
 * <a href="#Naming">Naming</a>	
 * <a href="#Constants">Constants</a>
@@ -22,7 +24,17 @@
 * <a href="#Testing">Testing</a>	
 * <a href="#JQuery">JQuery</a>
 * <a href="#References">References</a>
-	
+
+###<a name="Miscellaneous Code Conventions"></a>Miscellaneous Code Conventions
+
+* Use semicolons `;`
+* Commas last `,`
+* 2 spaces for indentation (no tabs)
+* Prefer `'` over `"`
+* `'use strict';`
+* 80 character line length
+* Write "attractive" code
+
 ###<a name="JS"></a>Javascript
 * Use Strict.
 * Define one component per file
