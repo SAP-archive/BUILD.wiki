@@ -35,15 +35,15 @@ You might know what you want to do. Otherwise consider contributing to BUILD in 
 
 Use the following procedure to change code, whether it is a bug fix or a new feature, and submit your changes:
 
-+ 1. Review the [License file](https://github.com/SAP/BUILD/blob/master/LICENSE.txt) which outlines both your and the BUILD Open Source Community's legal rights regarding your contribution. 
+1. Review the [License file](https://github.com/SAP/BUILD/blob/master/LICENSE.txt) which outlines both your and the BUILD Open Source Community's legal rights regarding your contribution. 
 
-+ 2. Download, read, sign, and send us our [Individual Contribution License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BIndividual%2BContributor%2BLicense%2BAgreement.pdf) if you want to submit code as an individual. Alternatively, if you want to submit code on behalf of your employer, a company representative authorized to do so needs to download, fill, and print the [Corporate Contributor License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BCorporate%2BContributor%2BLicense%2BAgreement.pdf) form.
+2. Download, read, sign, and send us our [Individual Contribution License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BIndividual%2BContributor%2BLicense%2BAgreement.pdf) if you want to submit code as an individual. Alternatively, if you want to submit code on behalf of your employer, a company representative authorized to do so needs to download, fill, and print the [Corporate Contributor License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BCorporate%2BContributor%2BLicense%2BAgreement.pdf) form.
 
-+ 3. Fork the module. For more information, see [Fork a Repo](https://help.github.com/articles/fork-a-repo/).
+3. Fork the module. For more information, see [Fork a Repo](https://help.github.com/articles/fork-a-repo/).
 
-+ 4. Install the required dependencies and tools.
+4. Install the required dependencies and tools.
 
-+ 5. Implement your new feature or bug fix on your branch, taking the following into consideration:
+5. Implement your new feature or bug fix on your branch, taking the following into consideration:
 
 a. Base all your work off of the master branch.
 b. Please name your branch to match the new feature of bug fix that you are submitting.
@@ -52,14 +52,14 @@ d. Implement your new feature or bug fix on your branch.
 e. For consistency, and to enhance the chances that your contribution will be passed for review without corrections required, ensure that your code conforms to our current approach. For more information, see the [BUILD Style Guide](https://github.com/SAP/BUILD/wiki/Coding-Guidelines-for-Angular-JS).
 f. Be sure your author field in Git is filled out correctly, including full name and email address. This enables us to credit you for your contribution.
 
-+ 6. Perform the requisite pre-pull request testing procedures. Please include tests to prove your code works.
+**Next**, perform the requisite pre-pull request testing procedures. Please include tests to prove your code works.
 [link to go in here]
 
-+ 7. Push the changes on your fork, and submit pull request for original repository. For more information, see [Using Pull Requests](https://help.github.com/articles/using-pull-requests/).
+**Next**, push the changes on your fork, and submit pull request for original repository. For more information, see [Using Pull Requests](https://help.github.com/articles/using-pull-requests/).
 
 **Note**: For guidelines on commit messages, see the [BUILD Style Guide](https://github.com/SAP/BUILD/wiki/Coding-Guidelines-for-Angular-JS).
 
-+ 8. When you have submitted a pull request, a reviewer on the project team reviews your contribution to evaluate whether it can be committed to the master copy of the project, whether further discussion and development for further consideration, or whether it is not accepted as a contribution. It is generally expected that some communication is required with contributors after they have submitted a pull request, and quite rare that a contribution is accepted without qualification on the first attempt. To identify reviewers and committers for each module, click [here](https://github.com/SAP/BUILD/wiki/Community-Roles).
+**Finally**, when you have submitted a pull request, a reviewer on the project team reviews your contribution to evaluate whether it can be committed to the master copy of the project, whether further discussion and development for further consideration, or whether it is not accepted as a contribution. It is generally expected that some communication is required with contributors after they have submitted a pull request, and quite rare that a contribution is accepted without qualification on the first attempt. To identify reviewers and committers for each module, click [here](https://github.com/SAP/BUILD/wiki/Community-Roles).
 
 ###Links to Contribution-Related Documents
 
