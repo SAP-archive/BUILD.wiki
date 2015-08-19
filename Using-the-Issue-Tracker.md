@@ -67,10 +67,9 @@ Follow these steps to report a bug you've found in BUILD:
 
 Once an issue has been created, you can click comment to add further comments or respond.
 
-##Links to Issue Trackers
+##Links to BUILD Module Issue Trackers
 
-# <a name="Modules in Build"></a> Modules in BUILD
-**Foundation Modules**
+**Foundation Module Issue Trackers** 
 + [angular-sap-common-directives module Issue Tracker](https://github.com/SAP/BUILD/issues)
 + [angular-sap-common-services module Issue Tracker](https://github.com/SAP/BUILD/issues)
 + [angular-sap-ui-elements module Issue Tracker](https://github.com/SAP/BUILD/issues)
@@ -89,7 +88,7 @@ Once an issue has been created, you can click comment to add further comments or
 + [angular-sap-html2canvas module Issue Tracker](https://github.com/SAP/BUILD/issues)
 + [angular-sap-d3-plugins module Issue Tracker](https://github.com/SAP/BUILD/issues)
 
-**Build Modules**
+**Build Module Issue Trackers**
 + [BUILD_PrototypeEditors module Issue Tracker](https://github.com/SAP/BUILD/issues)
 + [BUILD_Projects module Issue Tracker](https://github.com/SAP/BUILD/issues)
 + [BUILD_UICatalogManager module Issue Tracker](https://github.com/SAP/BUILD/issues)
@@ -105,7 +104,7 @@ Once an issue has been created, you can click comment to add further comments or
 + [BUILD_KeyBoardEventPolyfill module Issue Tracker](https://github.com/SAP/BUILD/issues)
 + [BUILD_jQuery module Issue Tracker](https://github.com/SAP/BUILD/issues)
 
-**Admin Modules**
+**Admin Module Issue Trackers**
 + [BUILD_AdminUsers module Issue Tracker](https://github.com/SAP/BUILD/issues)
 + [BUILD_Admin module Issue Tracker](https://github.com/SAP/BUILD/issues)
 + [BUILD_AdminAudit module Issue Tracker](https://github.com/SAP/BUILD/issues)
