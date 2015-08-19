@@ -28,7 +28,7 @@ The table below identifies key personnel in the core development teams for each 
 | [Previewer] (https://github.wdf.sap.corp/Norman/Previewer) |  | |I802776| |I055546| 
 | [User Research] (https://github.wdf.sap.corp/Norman/UserResearch) | I072556|Dublin Dev Team | I058807|I058807|I058153|
 | [Collaboration] (https://github.wdf.sap.corp/Norman/Collaboration) | Snr. Dev. (tbd) |Dublin Dev Team |I056744  | I072326| |
-| [Shell] (https://github.wdf.sap.corp/Norman/Shell) | I311181 | | Mark McSherry |  | I057952|
+| [Shell] (https://github.wdf.sap.corp/Norman/Shell) | I311181 | | I056744 |  | I057952|
 | [Analytics] (https://github.wdf.sap.corp/Norman/Analytics) |  | |  | | I820335 | 
 | [Common] (https://github.wdf.sap.corp/Norman/Common) |I305274 | |  | | I057952](https://github.wdf.sap.corp/I057952)),#I051516 | 
 | [Projects - aka Project Management] (https://github.wdf.sap.corp/Norman/Projects) | I313149 |Dublin Dev Team| I056744|I072326| I058153|
