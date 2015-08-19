@@ -13,6 +13,10 @@ We want to make it simple and rewarding to contribute to BUILD based on the foll
 
 Click [here to read the full BUILD Community Guidelines](https://github.com/SAP/BUILD/wiki/Community-Guidelines).
 
+##Our Development Process
+
+
+
 ##What to Contribute?
 
 You might know what you want to do. Otherwise consider contributing to BUILD in one or all of the following ways: 
