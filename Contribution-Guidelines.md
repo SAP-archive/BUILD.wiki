@@ -11,6 +11,8 @@ We want to make it simple and rewarding to contribute to BUILD based on the foll
 + Respectful, honest, and technically-oriented communications throughout.
 + Security as the number one priority. 
 
+Click [here to read the full BUILD Community Guidelines](https://github.com/SAP/BUILD/wiki/Community-Guidelines).
+
 ##What to Contribute?
 
 You might know what you want to do. Otherwise consider contributing to BUILD in one or all of the following ways: 
