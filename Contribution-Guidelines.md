@@ -30,9 +30,9 @@ You might know what you want to do. Otherwise consider contributing to BUILD in 
 
 Use the following procedure to change code, whether it is a bug fix or a new feature, and submit your changes:
 
-1. Review the [Apache License] which outlines both your and the BUILD Open Source Community's legal rights regarding your contribution. 
+1. Review the [License file](https://github.com/SAP/BUILD/blob/master/LICENSE.txt) which outlines both your and the BUILD Open Source Community's legal rights regarding your contribution. 
 
-2. Download, read, sign, and send us our [Individual Contribution License Agreement]() if you want to submit code as an individual. Alternatively, if you want to submit code on behalf of your employer, a company representative authorized to do so needs to download, fill, and print the [Corporate Contributor License Agreement]() form.
+2. Download, read, sign, and send us our [Individual Contribution License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BIndividual%2BContributor%2BLicense%2BAgreement.pdf) if you want to submit code as an individual. Alternatively, if you want to submit code on behalf of your employer, a company representative authorized to do so needs to download, fill, and print the [Corporate Contributor License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BCorporate%2BContributor%2BLicense%2BAgreement.pdf) form.
 
 3. Fork the module. For more information, see [Fork a Repo](https://help.github.com/articles/fork-a-repo/).
 
@@ -49,7 +49,7 @@ Use the following procedure to change code, whether it is a bug fix or a new fea
 
 6. Perform the requisite pre-pull request testing procedures. Please include tests to prove your code works.
 
-A link to a comprehensive guide to testing new code prior to submitting your pull request will be inserted shortly.
+[link to go in here]
 
 7. Push the changes on your fork, and submit pull request for original repository. Fore more information, see [Using Pull Requests]().
 
