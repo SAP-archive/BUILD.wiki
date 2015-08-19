@@ -32,7 +32,7 @@ You might know what you want to do. Otherwise consider contributing to BUILD in 
 
 + **Assist other users** - you can contribute to BUILD by helping others users who need support. You can check SAP Community Network (SCN) for support requests, or review the relevant BUILD module [Issue Tracker](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker).
 
-#Changing Code and Submitting Your Changes
+##Changing Code and Submitting Your Changes
 
 Use the following procedure to change code, whether it is a bug fix or a new feature, and submit your changes:
 
