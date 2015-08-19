@@ -65,3 +65,46 @@ Follow these steps to report a bug you've found in BUILD:
 4. Click the <b>Submit Issue</b> button.
 
 Once an issue has been created, you can click comment to add further comments or respond.
+
+##Links to Issue Trackers
+
+# <a name="Modules in Build"></a> Modules in BUILD
+**Foundation Modules**
++ [angular-sap-common-directives module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [angular-sap-common-services module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [angular-sap-ui-elements module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [angular-sap-common-filters module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [node-sap-mongo-config module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [node-sap-common module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [node-sap-app-server module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [node-sap-mailer module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [node-sap-secure-store module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [node-sap-upload module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [node-sap-mongo](https://github.com/SAP/BUILD/tree/master/node-sap-mongo)
++ [node-sap-promise module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [node-sap-logging module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [node-sap-mongo-config module Issue Tracker](https://github.com/SAP/BUILD/issues) 
++ [node-sap-build module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [angular-sap-html2canvas module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [angular-sap-d3-plugins module Issue Tracker](https://github.com/SAP/BUILD/issues)
+
+**Build Modules**
++ [BUILD_PrototypeEditors module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_Projects module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_UICatalogManager module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_UserResearch module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_BusinessCatalogManager module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_Auth module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_Shell module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_SharedThirdParties module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_Common module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_AngularUIGrid module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_AngularUIGridTree module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_AngularUIGridZip](https://github.com/SAP/BUILD/tree/master/BUILD_AngularZip)
++ [BUILD_KeyBoardEventPolyfill module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_jQuery module Issue Tracker](https://github.com/SAP/BUILD/issues)
+
+**Admin Modules**
++ [BUILD_AdminUsers module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_Admin module Issue Tracker](https://github.com/SAP/BUILD/issues)
++ [BUILD_AdminAudit module Issue Tracker](https://github.com/SAP/BUILD/issues)
