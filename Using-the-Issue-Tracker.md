@@ -1,4 +1,4 @@
-Each [BUILD module]() on GitHub has an Issue Tracker. This page describes how to do the following:
+Each [BUILD module](https://github.com/SAP/BUILD) on GitHub has an Issue Tracker. This page describes how to do the following:
 
 * Report Bugs In the the Issue Tracker
 * Ask Questions Using the Issue Tracker 
