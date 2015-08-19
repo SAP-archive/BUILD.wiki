@@ -1,10 +1,11 @@
+**IMPORTANT: Please review our our [Communications Guidelines](https://github.com/SAP/BUILD/wiki/Communication-Guidelines) document before posting on the GitHub Issue Tracker.**
+
 Each [BUILD module](https://github.com/SAP/BUILD) on GitHub has an Issue Tracker. This page describes how to do the following:
 
 * Report Bugs In the the Issue Tracker
 * Ask Questions Using the Issue Tracker 
 * Propose Enhancements the Using Issue Tracker
-
-**IMPORTANT: Please review our our [Communications Guidelines](https://github.com/SAP/BUILD/wiki/Communication-Guidelines) document before posting on the GitHub Issue Tracker.**
+* Links to BUILD module Issue Trackers
 
 ###Report Bugs In the Issue Tracker
 
