@@ -1,5 +1,3 @@
-_BUILD is composed of [multiple modules](https://github.com/SAP/BUILD), each of which have their own repository. This document describes how to make contributions to any of these modules._ 
-
 We want to make it simple and rewarding to contribute to BUILD based on the following principles:  
 
 + As easy and transparent as possible to contribute.
@@ -14,10 +12,11 @@ We want to make it simple and rewarding to contribute to BUILD based on the foll
 Click [here to read the full BUILD Community Guidelines](https://github.com/SAP/BUILD/wiki/Community-Guidelines).
 
 ##Our Development Process
+_BUILD is composed of [multiple modules](https://github.com/SAP/BUILD), each of which have their own repository. There are core developers responsible for scheduled developments and for liaising with contributors. 
 
+You can communicate with the core developers for a BUILD module via the Issue Tracker for that module. For more information, see [Using the Issue Tracker](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker).
 
-
-##What to Contribute?
+##Making Contributions
 
 You might know what you want to do. Otherwise consider contributing to BUILD in one or all of the following ways: 
 
@@ -25,11 +24,9 @@ You might know what you want to do. Otherwise consider contributing to BUILD in 
 
 + **Contribute Bug Fixes** - browse the GitHub Issue Tracker for the relevant sub-project, and identify a bug with the label **Please Contribute** you want to fix. Before you begin, make sure that it is reproducible in the latest version of the sub-project, and has not already been fixed. For instructions on how to submit a pull request to include your bug fix in the latest version of the relevant module, see the _*Changing Code and Submitting Your Changes*_ section below.
 
-+ **Contribute Enhancements and Optimizations** - you can contribute new features or enhancements, or contribute to already scheduled new features (with the label **Please Contribute**) in the GitHub Issue Tracker for any BUILD module. However, we don't automatically accept all new feature. We request you propose and discuss new features with a core BUILD developer prior to coding your enhancements. You can contact members of the BUILD core development team [Using the Issue Tracker](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker). The core developer might have some valuable hints and tips that save you a lot of time of and effort. 
++ **Contribute Enhancements and Optimizations** - you can contribute new features or enhancements, or contribute to already scheduled new features (with the label **Please Contribute**) in the GitHub Issue Tracker for any BUILD module. However, we don't automatically accept all new feature, so wee recommend you propose and discuss new features with a core BUILD developer prior to coding your enhancements. You can contact members of the BUILD core development team [Using the Issue Tracker](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker). The core developer might have some valuable hints and tips that save you a lot of time of and effort.  When you're done you can submit a pull request to include your code. For more information see the _*Changing Code and Submitting Your Changes*_ section below.
 
-However, before you do any work beyond conceptual, we recommend you post an Issue with the label User Story on the GitHub Issue Tracker. When a core developer contacts you, discuss the proposed enhancement with them. For instructions on how to submit a pull request to include your bug fix in the latest version of the relevant module, see the _*Changing Code and Submitting Your Changes*_ section below.
-
-+ **Provide Miscellaneous Information** - inevitably, there is a wealth of information which the community would benefit from but that nobody has yet provided. We welcome contributions of all types of project-information, such as test scenarios and results in various environments, performance tests and results, How To or API documentation, and any other information you think the community will be able to use. Check the bugs in the GitHub Issue Tracker in the BUILD module you interested in contributing to. You might be able to provide further information, or a hint that helps other contributors understand the bug. [Click here](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker) for more information.
++ **Provide Miscellaneous Information** - inevitably, there is a wealth of information which the community would benefit from but that nobody has yet provided. We welcome all types of project-information, such as test scenarios and results in various environments, performance tests and results, How To or API documentation, and any other information you think the community will be able to use. Check the bugs in the GitHub Issue Tracker in the BUILD module you interested in contributing to. You might be able to provide further information, or a hint that helps other contributors understand the bug. [Click here](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker) for more information.
 
 + **###Assist other users** - you can contribute to BUILD by helping others users who need support. You can check SAP Community Network (SCN) for support requests, or review issues in the issue tracker. [Click here](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker) for more information.
 
