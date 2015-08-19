@@ -17,21 +17,21 @@ The table below identifies key personnel in the core development teams for each 
 | ------------- | ------------- | ------------- |------------- |------------- |------------- |
 | <a href="#Project and Sub-Project Steering Committee Members">Project Build Steering Committee |  | |? |? |?|
 | [Auth] (https://github.wdf.sap.corp/Norman/Auth) |  |Paris Dev Team  | |  |  | 
-| [Business Catalog Manager] (https://github.wdf.sap.corp/Norman/BusinessCatalogManager) |  | | Jean-Luc Schmit ([#I051501](https://github.wdf.sap.corp/I051501))| | Jérôme Leconte ([#I051710](https://github.wdf.sap.corp/I051710)) | 
-| [Sample Data Server] (https://github.wdf.sap.corp/Norman/SampleDataServer) |  | |Anand Nidamanaru ([#I038020](https://github.wdf.sap.corp/I038020)) |  | Ranjitha Balaraman ([I055549](https://github.wdf.sap.corp/I055549))  |
-| [UX Rule Engine] (https://github.wdf.sap.corp/Norman/UXRuleEngine ) |  | | Jean-Luc Schmit | | Nicolas Lunet([#I053631](https://github.wdf.sap.corp/I053631)) | 
+| [Business Catalog Manager] (https://github.wdf.sap.corp/Norman/BusinessCatalogManager) |  | |I051501| | I051710] | 
+| [Sample Data Server] (https://github.wdf.sap.corp/Norman/SampleDataServer) |  | |I03802 |  | I055549 |
+| [UX Rule Engine] (https://github.wdf.sap.corp/Norman/UXRuleEngine ) |  | | Jean-Luc Schmit | |I053631| 
 | [UI Composer] (https://github.wdf.sap.corp/Norman/UIComposer) |  | | #I802776|  | 
 | [Shared Workspace] (https://github.wdf.sap.corp/Norman/SharedWorkspace) |  | |I802776| |I055546|
 | [UX Rule Engine] (https://github.wdf.sap.corp/Norman/UXRuleEngine ) |  | |  | | I053631| 
-| [UI Composer] (https://github.wdf.sap.corp/Norman/UIComposer) |  | |I802776| Divyesh Jain ([#I820335](https://github.wdf.sap.corp/I820335)) | 
+| [UI Composer] (https://github.wdf.sap.corp/Norman/UIComposer) |  | |I802776| I820335| 
 | [UI Catalog Manager] (https://github.wdf.sap.corp/Norman/UICatalogManager) |  | | I038020| |I055549| 
 | [Previewer] (https://github.wdf.sap.corp/Norman/Previewer) |  | |I802776| |I055546| 
 | [User Research] (https://github.wdf.sap.corp/Norman/UserResearch) | I072556|Dublin Dev Team | I058807|I058807|I058153|
 | [Collaboration] (https://github.wdf.sap.corp/Norman/Collaboration) | Snr. Dev. (tbd) |Dublin Dev Team |I056744  | I072326| |
-| [Shell] (https://github.wdf.sap.corp/Norman/Shell) | I311181 | | Mark McSherry |  | Luan O'Carroll([#I057952](https://github.wdf.sap.corp/I057952))|
-| [Analytics] (https://github.wdf.sap.corp/Norman/Analytics) |  | |  | | Divyesh Jain ([#I820335](https://github.wdf.sap.corp/I820335)) | 
-| [Common] (https://github.wdf.sap.corp/Norman/Common) |Ian Quigley ([#I305274](https://github.wdf.sap.corp/I305274) | |  | | Luan O'Carroll([#I057952](https://github.wdf.sap.corp/I057952)), Gilles Poirot ([#I051516](https://github.wdf.sap.corp/I051516)) | 
-| [Projects - aka Project Management] (https://github.wdf.sap.corp/Norman/Projects) | John Long [I313149](https://github.wdf.sap.corp/I313149) |Dublin Dev Team| Mark McSherry  ([#I056744](https://github.wdf.sap.corp/I056744)) |Mark Hill ([#I072326](https://github.wdf.sap.corp/I072326))| Austin Devine ([#I058153](https://github.wdf.sap.corp/I058153))|
+| [Shell] (https://github.wdf.sap.corp/Norman/Shell) | I311181 | | Mark McSherry |  | I057952|
+| [Analytics] (https://github.wdf.sap.corp/Norman/Analytics) |  | |  | | I820335 | 
+| [Common] (https://github.wdf.sap.corp/Norman/Common) |I305274 | |  | | I057952](https://github.wdf.sap.corp/I057952)),#I051516 | 
+| [Projects - aka Project Management] (https://github.wdf.sap.corp/Norman/Projects) | I313149 |Dublin Dev Team| I056744|I072326| I058153|
 
 
 ##Who Contributes to BUILD Modules?"
