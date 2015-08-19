@@ -45,13 +45,6 @@ Use the following procedure to change code, whether it is a bug fix or a new fea
 
 5. Implement your new feature or bug fix on your branch, taking the following into consideration:
 
-Base all your work off of the master branch.
-a. Please name your branch to match the new feature of bug fix that you are submitting.
-b. Please do not submit more than one feature or bug fix per pull request.
-c. Implement your new feature or bug fix on your branch.
-d. For consistency, and to enhance the chances that your contribution will be passed for review without corrections required, ensure that your code conforms to our current approach. For more information, see the [BUILD Style Guide](https://github.com/SAP/BUILD/wiki/Coding-Guidelines-for-Angular-JS).
-e. Be sure your author field in Git is filled out correctly, including full name and email address. This enables us to credit you for your contribution.
-
 6. Perform the requisite pre-pull request testing procedures. Please include tests to prove your code works.
 [link to go in here]
 
@@ -71,3 +64,11 @@ e. Be sure your author field in Git is filled out correctly, including full name
 + [Corporate Contributor License Agreement](https://github.com/SAP/BUILD/blob/master/docs/SAP%20License%20Agreements/SAP%2BCorporate%2BContributor%2BLicense%2BAgreement.pdf) 
 + [Guidelines for Bug Reports](https://github.com/SAP/BUILD/wiki/Guidelines-for-Bug-Reports)
 + [Community Guidelines](https://github.com/SAP/BUILD/wiki/Community-Guidelines)
+
+
+a. Base all your work off of the master branch.
+b. Please name your branch to match the new feature of bug fix that you are submitting.
+c. Please do not submit more than one feature or bug fix per pull request.
+d. Implement your new feature or bug fix on your branch.
+e. For consistency, and to enhance the chances that your contribution will be passed for review without corrections required, ensure that your code conforms to our current approach. For more information, see the [BUILD Style Guide](https://github.com/SAP/BUILD/wiki/Coding-Guidelines-for-Angular-JS).
+f. Be sure your author field in Git is filled out correctly, including full name and email address. This enables us to credit you for your contribution.
