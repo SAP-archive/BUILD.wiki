@@ -30,7 +30,7 @@ You might know what you want to do. Otherwise consider contributing to BUILD in 
 
 + **Provide Miscellaneous Information** - inevitably, there is a wealth of information which the community would benefit from but that nobody has yet provided. We welcome all types of project-information, such as test scenarios and results in various environments, performance tests and results, How To or API documentation, and any other information you think the community will be able to use. Check the bugs in the GitHub Issue Tracker in the BUILD module you interested in contributing to. You might be able to provide further information, or a hint that helps other contributors understand the bug. View [Using the Issue Tracker](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker) for more information.
 
-+ **###Assist other users** - you can contribute to BUILD by helping others users who need support. You can check SAP Community Network (SCN) for support requests, or review the relevant BUILD module [Issue Tracker](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker).
++ **Assist other users** - you can contribute to BUILD by helping others users who need support. You can check SAP Community Network (SCN) for support requests, or review the relevant BUILD module [Issue Tracker](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker).
 
 
 #Changing Code and Submitting Your Changes
