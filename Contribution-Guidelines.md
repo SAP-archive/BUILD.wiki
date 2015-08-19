@@ -9,7 +9,7 @@ We want to make it simple and rewarding to contribute to BUILD based on the foll
 + Respectful, honest, and technically-oriented communications throughout.
 + Security as the number one priority. 
 
-Click [here to read the full BUILD Community Guidelines](https://github.com/SAP/BUILD/wiki/Community-Guidelines).
+View the [BUILD Community Guidelines](https://github.com/SAP/BUILD/wiki/Community-Guidelines) here.
 
 ##Our Development Process
 _BUILD is composed of [multiple modules](https://github.com/SAP/BUILD), each of which have their own repository. There are core developers responsible for scheduled developments and for liaising with contributors. 
