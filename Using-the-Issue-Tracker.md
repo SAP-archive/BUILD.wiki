@@ -51,8 +51,8 @@ Follow these steps to report a bug you've found in BUILD:
 
 1. New feature or enhancement proposals can be created using the GitHub Issue Tracker for each sub-project.
 
-2. Include the text *#Feature Enhancement* in the title of issue.
+2. Include the text **#Feature Enhancement** in the title of issue.
 
-3. Click the *Submit Issue* button.
+3. Click the <b>Submit Issue</b> button.
 
 Once an issue has been created, you can click comment to add further comments or respond.
