@@ -14,7 +14,7 @@ View the [BUILD Community Guidelines](https://github.com/SAP/BUILD/wiki/Communit
 ##Our Development Process
 BUILD is composed of multiple modules, each of which have their own repository. 
 
-There are core developers responsible for scheduled developments and for liaising with contributors. You can communicate with the core developers for a BUILD module via the Issue Tracker for that module. For more information, see [Using the Issue Tracker](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker).
+There are core developers for each BUILD module responsible for scheduled developments and for liaising with contributors. You can communicate with the core developers for a BUILD module via the Issue Tracker for that module. For more information, see [Using the Issue Tracker](https://github.com/SAP/BUILD/wiki/Using-the-Issue-Tracker).
 
 You can read about **Making Contributions** to BUILD in the next section of this document.
 
