@@ -1,4 +1,4 @@
-_BUILD is composed of (https://github.com/SAP/BUILD/edit/master/README.md)[multiple modules], each of which have their own repository. This document describes how to make contributions to any of these modules._ 
+_BUILD is composed of [multiple modules](https://github.com/SAP/BUILD/edit/master/README.md), each of which have their own repository. This document describes how to make contributions to any of these modules._ 
 
 We want to make it simple and rewarding to contribute to BUILD based on the following principles:  
 
