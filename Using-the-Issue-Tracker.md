@@ -18,7 +18,7 @@ Follow these steps to report a bug you've found in BUILD:
 
 2. To report a bug, click the <i>New Issue</i> button in the Issue Tracker of the relevant <a href="#Useful Links"></a>module.
 
-3. Include the text **#Bug** in the title of issue. 
+3. Apply the <code>Bug</code> label to the issue by clicking the cog symbol in the *Labels* panel on the right of the page and selecting <code>Bug</code>.
 
 4. You can highlight issues you create in the Issue Tracker for the attention of a specific person by adding # and the relevant GitHub user name / identifier to the title of the issue. GitHub usernames are displayed in parentheses in the table below. If you do not identify a specific user, your issue is assigned to the most appropriate member of the team. To identify team member of individual BUILD modules, [click here](https://github.com/SAP/BUILD/wiki/Community-Roles).
 
@@ -41,9 +41,11 @@ Follow these steps to report a bug you've found in BUILD:
 
 ###Ask Questions Using Issue Tracker
 
+Questions can be general, or can be proposals for new features. To create a question in the Issue Tracker:
+
 1. Click the <b>New Issue</b> button in the Issue Tracker of the relevant <a href="#Useful Links"></a>sub-project.
 
-2. Include the text **#Question** in the title of issue.
+2. Apply the <code>Question</code> label to the issue by clicking the cog symbol in the *Labels* panel on the right of the page and selecting <code>Question</code>.
 
 3. You can highlight issues you create in the Issue Tracker for the attention of a specific person by adding # and the relevant GitHub user name / identifier to the title of the issue. GitHub usernames are displayed in parentheses in the table below. If you do not identify a specific user, your issue is assigned to the most appropriate member of the team. To identify team member of individual BUILD modules, [click here](https://github.com/SAP/BUILD/wiki/Community-Roles).
 
@@ -59,7 +61,7 @@ Follow these steps to report a bug you've found in BUILD:
 
 1. New feature or enhancement proposals can be created using the GitHub Issue Tracker for each sub-project.
 
-2. Include the text **#Feature Enhancement** in the title of issue.
+2. Apply the <code>Feature Enhancement</code> label to the issue by clicking the cog symbol in the *Labels* panel on the right of the page and selecting <code>Feature Enhancement</code>.
 
 3. You can highlight issues you create in the Issue Tracker for the attention of a specific person by adding # and the relevant GitHub user name / identifier to the title of the issue. GitHub usernames are displayed in parentheses in the table below. If you do not identify a specific user, your issue is assigned to the most appropriate member of the team. To identify team member of individual BUILD modules, [click here](https://github.com/SAP/BUILD/wiki/Community-Roles).
 
