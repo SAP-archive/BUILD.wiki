@@ -9,7 +9,7 @@ BUILD is composed of multiple modules, each of which have their own repository. 
 * Links to BUILD module Issue Trackers
 
 ###Labels in the Issue Tracker
-The following labels are using the BUILD Issue Trackers:
+The following labels are used the BUILD Issue Trackers:
 + <code>Bug</code> - to be assigned to bug reports.
 + <code>Regression Bug</code> - core developers or contributors assign this label to issues describing bugs that result accidentally from other bugs or enhancement code changes. 
 + <code>Pending Approval</code> - core developers assign this label to approve issues submitted by contributions.
