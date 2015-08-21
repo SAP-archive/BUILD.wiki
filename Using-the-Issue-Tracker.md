@@ -2,6 +2,7 @@
 
 Each [BUILD module](https://github.com/SAP/BUILD) on GitHub has an Issue Tracker. This page describes how to do the following:
 
+* Labels in BUILD Issue Trackers.
 * Report Bugs In the the Issue Tracker
 * Ask Questions Using the Issue Tracker 
 * Propose Enhancements the Using Issue Tracker
