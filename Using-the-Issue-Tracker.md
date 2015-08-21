@@ -1,12 +1,24 @@
 **IMPORTANT: Please review our our [Communications Guidelines](https://github.com/SAP/BUILD/wiki/Communication-Guidelines) document before posting on the GitHub Issue Tracker.**
 
-Each [BUILD module](https://github.com/SAP/BUILD) on GitHub has an Issue Tracker. This page describes how to do the following:
+BUILD is composed of multiple modules, each of which have their own repository. Each [BUILD module](https://github.com/SAP/BUILD) on GitHub has an Issue Tracker. This page describes how to do the following:
 
-* Labels in BUILD Issue Trackers.
+* Labels in BUILD Issue Tracker
 * Report Bugs In the the Issue Tracker
 * Ask Questions Using the Issue Tracker 
 * Propose Enhancements the Using Issue Tracker
 * Links to BUILD module Issue Trackers
+
+###Labels in the Issue Tracker
+The following labels are using the BUILD Issue Trackers:
++ <code>Bug</code> - to be assigned to bug reports.
++ <code>Regression Bug</code> - core developers or contributors assign this label to issues describing bugs that result accidentally from other bugs or enhancement code changes. 
++ <code>Pending Approval</code> - core developers assign this label to approve issues submitted by contributions.
++ <code>Question</code> - contributors assign this label to identify their issues as questions.
++ <code>Feature Request</code> - contributors assign this label to identify their issues as feature requests.
++ <code>Enhancement</code> - core developers or contributions assign this label to issues about enhancements to existing features, and new features.
++ <code>Help Wanted</code> - core developers assign this to issues, such as bugs and enhancments, for his contributions are required by priority. 
+
+BUILD is composed of multiple modules, each of which have their own repository
 
 ###Report Bugs In the Issue Tracker
 
