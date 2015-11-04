@@ -1,6 +1,6 @@
 ### [BUILD](https://github.com/SAP/BUILD)
 
-BUILD is a collaborative design tool that enables non-technical users to create interactive prototypes with realistic sample data, making it easier to capture more accurate user feedback and jump-starting development.
+BUILD is a collaborative design tool that enables non-technical users to create interactive prototypes with realistic sample data, making it easier to capture more accurate user feedback and jump-start development.
 
 BUILD prototypes are rich HTML5 applications that can run responsively on any device and can optionally be equipped with various enterprise services. The ability to plug-in user interface (UI) libraries enables the generation of prototypes with different frameworks, such as Angular and Open UI5.
 
